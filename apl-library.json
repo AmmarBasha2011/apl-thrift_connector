@@ -1,20 +1,20 @@
 {
-  "name": "thrift_connector",
-  "package": "thrift_connector",
-  "version": "1.0.0",
-  "title": "مكتبة thrift_connector — مكتبة thrift_connector للغة APL للغة APL",
-  "description": "مكتبة thrift_connector للغة APL. كلمات عربية للغة APL تلف حزمة thrift_connector.",
-  "entry": "thrift_connector_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "thrift_connector"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "thrift_connector"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-thrift_connector"
+ "name": "thrift_connector",
+ "package": "thrift_connector",
+ "version": "1.0.0",
+ "title": "مكتبة thrift_connector للغة APL",
+ "description": "مكتبة thrift_connector للغة APL. كلمات عربية للغة APL تلف حزمة thrift_connector.",
+ "entry": "thrift_connector_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "thrift_connector"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "thrift_connector"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-thrift_connector"
 }
