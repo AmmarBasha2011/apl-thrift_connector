@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة thrift_connector للغة APL
 
 مكتبة thrift_connector للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `thrift_connector`.
